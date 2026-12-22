@@ -4,12 +4,11 @@ Welcome to my technical knowledge base and offensive security portfolio!
 
 **Built with beginners in mind:** This is a friendly, beginner-to-intermediate platform designed for learners who already have **basic knowledge of TCP/IP and Operating Systems (Linux/Windows)**. I love breaking down complex concepts and explaining every step from the perspective of someone seeing it for the very first time—making every command, concept, and attack vector clear, practical, and easy to follow.
 
+> **Goal:** Show how technical findings are translated into clear, actionable security reports for both technical teams and non-technical stakeholders.
+
 This repository documents my structured penetration testing workflow, lab write-ups, and custom automation scripts developed through hands-on CTF challenges, virtual machines, and continuous security research.
 
 > ⚠️ **Disclaimer:** All notes, methodologies, and scripts documented here are strictly for educational purposes and authorized security assessments in controlled lab environments.
-
-> **Goal:** Show how technical findings are translated into clear, actionable security reports for both technical teams and non-technical stakeholders.
-
 
 ---
 
@@ -35,6 +34,7 @@ Click on any phase below to explore beginner-friendly guides, command references
 | **06** | [Post-Exploitation & Reporting](./methodology-notes/06-post-exploitation-reporting/README.md) | Pivoting, Tunneling, Lateral Movement, Executive & Technical Reporting |
 | **🧪** | [Labs & CTF Write-ups](./labs-and-ctfs/README.md) | Step-by-step walkthroughs of vulnerable VMs and CTF challenges |
 | **⚙️** | [Automation Scripts](./automation-scripts/README.md) | Custom Python & Bash scripts with clear usage examples |
+| **📄** | [Pentest Reports](./pentest-reports/README.md) | Executive & technical vulnerability reports, CVSS scoring & remediation |
 
 ---
 
@@ -56,5 +56,6 @@ Davichi_Offensive/
 │   ├── 05-privilege-escalation/
 │   └── 06-post-exploitation-reporting/
 ├── labs-and-ctfs/
-└── automation-scripts/
+├── automation-scripts/
+└── pentest-reports/                   # Sample reports, templates & remediation guides
 
