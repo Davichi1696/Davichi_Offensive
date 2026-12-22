@@ -1,4 +1,4 @@
-# 🛡️ Davichi_Offensive Security & Red Team Portfolio
+# 🟥 Davichi_Offensive Security & Red Team Portfolio
 
 Welcome to my technical knowledge base and offensive security portfolio! 
 
