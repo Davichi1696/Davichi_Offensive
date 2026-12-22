@@ -8,6 +8,9 @@ This repository documents my structured penetration testing workflow, lab write-
 
 > ⚠️ **Disclaimer:** All notes, methodologies, and scripts documented here are strictly for educational purposes and authorized security assessments in controlled lab environments.
 
+> **Goal:** Show how technical findings are translated into clear, actionable security reports for both technical teams and non-technical stakeholders.
+
+
 ---
 
 ## 👨‍💻 Technical Focus & Core Competencies
@@ -54,3 +57,4 @@ Davichi_Offensive/
 │   └── 06-post-exploitation-reporting/
 ├── labs-and-ctfs/
 └── automation-scripts/
+
