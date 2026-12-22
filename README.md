@@ -1,2 +1,56 @@
-# Davichi_Offensive
-A friendly, beginner-to-intermediate offensive security &amp; Red Team knowledge base. Built for learners with basic TCP/IP and OS knowledge, it breaks down complex pentesting concepts, commands, and attack vectors from a first-timer's perspective—featuring structured notes, CTF write-ups, and automation scripts.
+# 🛡️ Davichi_Offensive | Offensive Security & Red Team Portfolio
+
+Welcome to my technical knowledge base and offensive security portfolio! 
+
+**Built with beginners in mind:** This is a friendly, beginner-to-intermediate platform designed for learners who already have **basic knowledge of TCP/IP and Operating Systems (Linux/Windows)**. I love breaking down complex concepts and explaining every step from the perspective of someone seeing it for the very first time—making every command, concept, and attack vector clear, practical, and easy to follow.
+
+This repository documents my structured penetration testing workflow, lab write-ups, and custom automation scripts developed through hands-on CTF challenges, virtual machines, and continuous security research.
+
+> ⚠️ **Disclaimer:** All notes, methodologies, and scripts documented here are strictly for educational purposes and authorized security assessments in controlled lab environments.
+
+---
+
+## 👨‍💻 Technical Focus & Core Competencies
+* **Network & Protocol Analysis:** Deep understanding of the TCP/IP stack, Layer 7 protocols, and how services interconnect—explained from the ground up.
+* **Web Application Security:** Identifying vulnerabilities in CMS platforms, SQL Injection (SQLi), Cross-Site Scripting (XSS), and authentication flaws with step-by-step breakdowns.
+* **System & Cloud Exploitation:** Manual and automated enumeration, privilege escalation (Linux/Windows), and cloud attack vectors.
+* **Automation & Scripting:** Custom tooling in Python and Bash written to simplify reconnaissance, brute-forcing, and repetitive tasks.
+
+---
+
+## 🧭 Interactive Repository Navigation
+
+Click on any phase below to explore beginner-friendly guides, command references, and visual walkthroughs:
+
+| Phase | Directory | Focus Areas |
+| :--- | :--- | :--- |
+| **01** | [Reconnaissance](./methodology-notes/01-reconnaissance/README.md) | OSINT, Passive/Active Discovery, Subdomain & DNS Enumeration |
+| **02** | [Scanning & Enumeration](./methodology-notes/02-scanning-enumeration/README.md) | Port Scanning, Service Fingerprinting, SMB, SNMP, Web Enumeration |
+| **03** | [Vulnerability Analysis](./methodology-notes/03-vulnerability-analysis/README.md) | CVE Research, CMS Auditing, Misconfiguration Analysis |
+| **04** | [Exploitation Notes](./methodology-notes/04-exploitation-notes/README.md) | Web Attacks (SQLi, XSS), Exploit Adaptation, Payload Delivery |
+| **05** | [Privilege Escalation](./methodology-notes/05-privilege-escalation/README.md) | Linux/Windows Local Enumeration, SUID, Cron, Kernel & Service Flaws |
+| **06** | [Post-Exploitation & Reporting](./methodology-notes/06-post-exploitation-reporting/README.md) | Pivoting, Tunneling, Lateral Movement, Executive & Technical Reporting |
+| **🧪** | [Labs & CTF Write-ups](./labs-and-ctfs/README.md) | Step-by-step walkthroughs of vulnerable VMs and CTF challenges |
+| **⚙️** | [Automation Scripts](./automation-scripts/README.md) | Custom Python & Bash scripts with clear usage examples |
+
+---
+
+## 📂 Quick Folder Overview
+
+<details>
+<summary><b>Click to expand full directory tree</b></summary>
+
+```text
+Davichi_Offensive/
+├── README.md
+├── assets/
+│   └── images/                        # Screenshots, network diagrams & PoC visuals
+├── methodology-notes/
+│   ├── 01-reconnaissance/
+│   ├── 02-scanning-enumeration/
+│   ├── 03-vulnerability-analysis/
+│   ├── 04-exploitation-notes/
+│   ├── 05-privilege-escalation/
+│   └── 06-post-exploitation-reporting/
+├── labs-and-ctfs/
+└── automation-scripts/
