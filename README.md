@@ -35,7 +35,7 @@ Click on any phase below to explore beginner-friendly guides, command references
 | **USEFULL** | [Kali Linux Essentials](./kali-linux-essentials/README.md) | Terminal Navigation, File Permissions, Networking & System Basics |
 | **🧪** | [Labs & CTF Write-ups](./labs-and-ctfs/README.md) | Step-by-step walkthroughs of vulnerable VMs and CTF challenges |
 | **⚙️** | [Automation Scripts](./automation-scripts/README.md) | Custom Python & Bash scripts with clear usage examples |
-| **📄** | [Pentest Reports](./pentest-reports/README.md) | Executive & technical vulnerability reports, CVSS scoring & remediation |
+| **📄** | [Pentest Reports](./pentest-reports/README.md) | Executive & technical vulnerability reports, CVSS scoring, remediation & Executive & Technical Reporting |
 
 ---
 
@@ -59,5 +59,5 @@ Davichi_Offensive/
 ├── Kali-Linux-Essentials/
 ├── labs-and-ctfs/
 ├── automation-scripts/
-└── pentest-reports/                   # Sample reports, templates & remediation guides
+└── pentest-reports/                   # Sample reports, templates & remediation guides, Executive & Technical Reporting
 
