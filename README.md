@@ -31,7 +31,7 @@ Click on any phase below to explore beginner-friendly guides, command references
 | **03** | [Vulnerability Analysis](./methodology-notes/03-vulnerability-analysis/README.md) | CVE Research, CMS Auditing, Misconfiguration Analysis |
 | **04** | [Exploitation Notes](./methodology-notes/04-exploitation-notes/README.md) | Web Attacks (SQLi, XSS), Exploit Adaptation, Payload Delivery |
 | **05** | [Privilege Escalation](./methodology-notes/05-privilege-escalation/README.md) | Linux/Windows Local Enumeration, SUID, Cron, Kernel & Service Flaws |
-| **06** | [Post-Exploitation](./methodology-notes/06-post-exploitation/README.md) | Pivoting, Tunneling, Lateral Movement, Executive & Technical Reporting |
+| **06** | [Post-Exploitation](./methodology-notes/06-post-exploitation/README.md) | Pivoting, Tunneling, Lateral Movement |
 | **USEFULL** | [Kali Linux Essentials](./kali-linux-essentials/README.md) | Terminal Navigation, File Permissions, Networking & System Basics |
 | **🧪** | [Labs & CTF Write-ups](./labs-and-ctfs/README.md) | Step-by-step walkthroughs of vulnerable VMs and CTF challenges |
 | **⚙️** | [Automation Scripts](./automation-scripts/README.md) | Custom Python & Bash scripts with clear usage examples |
