@@ -58,6 +58,12 @@ The main directory root (/) of the filesystem is at the top of the tree, and the
 
 **2. User Management & File Permissions**
 
+## 👤 User & Permission Management
+
+### Check Current User & Switch Accounts
+Shows which user you are currently logged in as:
+```bash
+whoami
 
 ### Check Current User & Switch Accounts
 ```bash
