@@ -57,6 +57,18 @@ The main directory root (/) of the filesystem is at the top of the tree, and the
 
 
 **2. User Management & File Permissions**
+
+
+### Check Current User & Switch Accounts
+```bash
+# Shows which user I am currently logged in as
+whoami
+
+# Switches to the superuser (root) - requires your user to be in the 'sudo' group
+sudo su
+
+# Switches to whichever specific user you want
+su <username>
  
 ################################# User ##################################################
 
