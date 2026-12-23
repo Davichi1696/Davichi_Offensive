@@ -1,7 +1,14 @@
 # 🐉 **Kali Linux Essentials & Basic Commands**
 
-**Prerequisites:** Basic familiarity with how an operating system works (Worst case, there is a brief explanation of Linux architecture.)
-Goal: Build confidence in the Linux terminal by learning essential navigation, file management, permission, and networking commands—explained from a first-timer's perspective.
+# 🐉 Kali Linux Essentials & Basic Commands
+
+[⬅️ Back to Main Portfolio](../README.md)
+
+> **Prerequisites:** Basic familiarity with how an operating system works *(or start with the Linux Architecture guide below if you are brand new)*.  
+> **Goal:** Build confidence in the Linux terminal by learning essential navigation, file management, permission, and networking commands—explained from a first-timer's perspective.
+
+> [!WARNING]
+> **Disclaimer:** All commands, methodologies, and configurations documented here are strictly for educational purposes and authorized security assessments in controlled lab environments.
 
 
 
@@ -18,45 +25,36 @@ Goal: Build confidence in the Linux terminal by learning essential navigation, f
 
 First-timer tip: Unlike Windows (C:\), Linux starts everything at the root directory (/). Your personal workspace is always /home/kali (represented by ~).
 
-## ################################### Architecture ####################################
+### 🛠️ Architecture
 
 The main directory root (/) of the filesystem is at the top of the tree, and the following are the most important subdirectories to know:
 
-**/bin** --> Where application binaries (the equivalent of executables in Microsoft Windows or applications in macOS) reside, for example de ls command we can use it from this directory
+### 📂 Linux Filesystem Architecture (`/`)
 
-**/boot** --> contains the neccesary files for the startup
+<details open>
+<summary><b>🧭 Click to Expand/Collapse Core Linux Directories</b></summary>
 
-**/dev** --> It has essential file like sda1 (Our main storage space)
+| Directory / File | Purpose (First-Timer Explanation) | Practical Example / Security Note |
+| :--- | :--- | :--- |
+| **`/bin`** | Essential user application binaries (similar to `.exe` files in Windows). | Core commands like `ls`, `cp`, and `cat` live here. |
+| **`/boot`** | Contains all critical files required to start up (boot) the operating system. | Linux kernel (`vmlinuz`) and bootloader configs. |
+| **`/dev`** | Device files representing physical and virtual hardware components. | `sda1` (your main storage drive/partition). |
+| **`/etc`** | System-wide configuration files that control how programs and services start and behave. | Network configs, user lists, and service settings. |
+| **`/etc/sudoers`** | Controls which users or groups can run commands with administrator (`root`) privileges. | High-value target during privilege escalation audits. |
+| **`/etc/apt/sources.list`** | Lists the software repositories where `apt` downloads and installs packages from. | Used when updating Kali or adding third-party tool repos. |
+| **`/home`** | Personal workspace folders (`Desktop`, `Downloads`, etc.) for every standard user. | `/home/kali` (excludes the `root` user). |
+| **`/lib`** | Shared program libraries required by essential binaries (similar to Windows `.dll` files). | Kernel modules and core C libraries. |
+| **`/media`** | Automatic mount point for removable devices like USB drives and CDs. | `/media/usb-drive` |
+| **`/mnt`** | Manual mount point for temporary filesystems or external partitions (e.g., a Windows drive). | Deleting files here will not break the core Linux OS. |
+| **`/opt`** | Optional third-party software, add-on applications, and custom tools. | Great place to store cloned GitHub tools or external exploits. |
+| **`/root`** | The personal home directory of the all-powerful `root` (administrator) user. | Located directly under `/` instead of inside `/home`. |
+| **`/sbin`** | System binaries meant primarily for administrative tasks run by `root`. | Tools like `ifconfig`, `fdisk`, and `iptables`. |
+| **`/srv`** | Data and files served by system services hosted on the machine. | Web server files (e.g., Apache/Nginx) or FTP directories. |
+| **`/tmp`** | Temporary files created by programs and users—automatically wiped on reboot. | Commonly used to drop scripts or payloads during CTFs. |
+| **`/usr`** | Secondary hierarchy containing user utilities, documentation, and non-essential programs. | `/usr/share/wordlists` (where `rockyou.txt` lives in Kali!). |
+| **`/var`** | Variable data files that constantly change while the system runs. | System logs (`/var/log`), emails, and local databases. |
 
-**/etc** --> Generally contains the Linux configuration files—files that control when and how programs start up, it has the files configuration for each program we use.
-
-**/etc/sudoers** --> In this file, I can add users as superusers and grant them full permissions.
-
-**/home** --> The user’s home directory for each user (Like desktop, downloads, music for each user) despite the root user.
-
-**/lib** --> Where you’ll find libraries (shared programs that are similar to Windows DLLs) for the essential binaries programs.
-
-**/media** --> Where CDs and USB devices are usually attached or mounted to the filesystem
-
-**/mnt** --> Where other filesystems are attached or mounted to the filesystem, such as another OS like windows it will be like a partion, If the files inside this directory are deleted, this action wont affect the central functionality of our OS.
-
-**/opt** --> This contains subdirectory for aditional programs such as google or exploit of internet.
-
-**/root** --> The home directory of the all-powerful root user, is the only directory which has a directory inside the /
-
-**/sbin** --> it has essential binaries that are execute by the root user.
-
-**/srv** --> when we use services as apache of a web server probably the files will be save in this directory.
-
-**/temp** --> they are temporary files which will be eliminated o deleted when the system is restarted.
-
-**/usr** --> it contains the files that are execute for every user, this commands arent common but usefull
-
-**/var** --> It has differents files such as logs, email, databases
- 
-**/etc/apt/sources.list** --> Is a file that contains a list of software repositories (sources) from which the apt-get (or apt) package manager can download and install software packages on your system.
- 
-
+</details>
 
 ## **2. User Management & File Permissions**
 
