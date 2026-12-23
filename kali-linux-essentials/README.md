@@ -16,7 +16,7 @@
 * [2. User Management & File Permissions](#2-user-management--file-permissions)
 * [3. Terminal Navigation, File Manipulation & Creation](#3-terminal-navigation-file-manipulation--creation)
 * [4. Apps installations](#4-Apps-installations)
-* [5. Networking & Connectivity Basics](#4-networking--connectivity-basics)
+* [5. Networking & Connectivity Basics](#5-networking--connectivity-basics)
 
 
 ## **1. Terminal Navigation & File System Architecture**
@@ -97,7 +97,12 @@ Shows which groups my user belongs to:
 id
 ```
 
-<img width="564" height="752" alt="image" src="https://github.com/user-attachments/assets/e2d166f9-a08f-4bb8-9972-d6eb2f8263a7" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e2d166f9-a08f-4bb8-9972-d6eb2f8263a7" alt="Linux User, Group, and File Permissions Breakdown" width="600">
+  <br>
+  <em>Figure 1: Visual breakdown of Linux user/group ownership, permission strings, and octal notation.</em>
+</p>
+
 
 #### Breakdown of the Output
 * **`uid=1000(kali)` (User ID):** Your unique user identification number (`1000`) and username (`kali`). Linux identifies you by this number behind the scenes, not by your username. *(Note: `0` is always the `root` superuser).*
