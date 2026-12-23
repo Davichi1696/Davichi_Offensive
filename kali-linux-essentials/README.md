@@ -78,8 +78,10 @@ The main directory root (/) of the filesystem is at the top of the tree, and the
 
 **#id** --> Shows which groups my user belongs to.
 
+
 xxxxxxx      xxxxxxx        xxxxxx
 user         group          others (We fall under "others" if our user/group is not listed in the file's owner or group permissions)
+
 
 **With ID / Permissions Breakdown**
        -                  rwx                  rwx                    rwx					R=4  W=2  X=1
