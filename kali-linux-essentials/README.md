@@ -113,14 +113,36 @@ getent <group>
 
 Adds a user to a specific group:
 ```bash
-sudo usermod -a -G group username 
+sudo usermod -a -G <group> <username> 
 ```
 
 Removes a user from a specific group:
 ```bash
-sudo gpasswd --delete user group
+sudo gpasswd --delete <user> <group>
+```
+### To change file permissions you could use
+chmod
+In the next texts is going to be explained
+
+Displays the built-in help menu and usage reference for the chmod command directly in the terminal
+```bash
+chmod --help
+```bash
+ugoa = u(ser) g(roup) o(others) a(ll)
+
+Changes permissions so all users can read, write, and execute the file (note: the creator/owner is included in "all"):
+```bash
+chmod a+rwx <file_to_change_permissions>
+```
+Or could be with numbers instead:
+```bash
+chmod 777 <file_to_change_permissions>
 ```
 
+Removes read and write permissions from the user (owner), and removes only read permissions from others:
+```bash
+chmod u-rw,o-r <file_to_change_permissions>
+```
 
 
 
