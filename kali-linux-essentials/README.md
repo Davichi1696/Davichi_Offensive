@@ -491,6 +491,57 @@ wget http://192.168.173
 
 ## 5. Networking & Connectivity Basics
 
+### Networking Commands & Configuration
+
+Queries and displays all active network interfaces and their current IP configurations:
+```bash
+ifconfig
+```
+
+* **`lo` (Loopback Interface):** Used to test network services locally on your own machine (such as a local web server at `127.0.0.1`).
+* **`wlan0` (Wireless Interface):** Represents your wireless network adapter (Wi-Fi).
+
+Manually assigns a static IP address, netmask, and broadcast address to a network interface (shown here for `eth0`, and works the same way for `wlan0`):
+```bash
+ifconfig eth0 192.168.181.115 netmask 255.255.0.0 broadcast 192.168.1.255
+```
+
+#### Changing the MAC Address (Spoofing)
+Brings the network interface down, assigns a new custom MAC address, and brings the interface back up:
+```bash
+ifconfig eth0 down
+ifconfig eth0 hw ether 00:11:22:33:44:55
+ifconfig eth0 up
+```
+
+Requests and assigns a dynamic IP address via DHCP to the `wlan0` wireless interface:
+```bash
+dhclient wlan0
+```
+
+Displays wireless network interfaces and Wi-Fi connection details (such as SSID, frequency, and signal quality):
+```bash
+iwconfig
+```
+
+Displays the system's IP routing table (showing gateways and network paths):
+```bash
+ip route show
+```
+
+Deletes a specific default gateway route associated with an interface (e.g., `vmnet1`):
+```bash
+ip route del default dev vmnet1
+```
+
+Adds a new default gateway route through a specific gateway IP and network interface (`wlan0`):
+```bash
+ip route add default via <gateway_IP> dev wlan0
+```
+
+#### DNS & Local Host Configuration
+* **`/etc/resolv.conf`:** System file that defines your DNS servers. Linux queries them in the exact order listed in the file (e.g., you can list your local DNS server first, followed by a public DNS like Google's `8.8.8.8`).
+* **`/etc/hosts`:** Local hostname resolution file where you can manually map custom domain names or websites to specific IP addresses on your machine.
 
 
 
