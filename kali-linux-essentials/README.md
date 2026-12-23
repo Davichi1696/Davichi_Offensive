@@ -261,6 +261,7 @@ Searches for files or directories matching "flag" (`bandera`) and filters the ou
 ```bash
 find / -name "*bandera*" 2>/dev/null | grep bandera
 ```
+* **`*` (Wildcard):** Matches any character(s) or number(s).
 
 Searches for files matching `bandera*.txt` (or exact filename `ftpusers`) while hiding permission errors:
 ```bash
