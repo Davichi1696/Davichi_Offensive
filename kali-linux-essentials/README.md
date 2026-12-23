@@ -17,8 +17,6 @@
 * [3. Terminal Navigation, File Manipulation & Creation](#3-terminal-navigation-file-manipulation--creation)
 * [4. Apps installations](#4-Apps-installations)
 * [5. Networking & Connectivity Basics](#4-networking--connectivity-basics)
-* [5. Process, Service & Package Management](#5-process-service--package-management)
-* [6. Visual Walkthrough & Additional Resources](#6-visual-walkthrough--additional-resources)
 
 
 ## **1. Terminal Navigation & File System Architecture**
@@ -486,7 +484,7 @@ wget http://192.168.173
 ```
 
 
-
+## 5. Networking & Connectivity Basics
 
 
 
