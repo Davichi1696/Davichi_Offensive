@@ -1,6 +1,6 @@
 # 🔍 Phase 01: Footprinting
 
-[⬅️ Back to Main Portfolio](../README.md)
+[⬅️ Back to Main Portfolio](../../README.md)
 
 > **Prerequisites:** Basic familiarity with the Linux command line, DNS concepts, and how web applications and IP addressing work.
 
