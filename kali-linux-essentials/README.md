@@ -104,3 +104,23 @@ id
 * **`uid=1000(kali)` (User ID):** Your unique user identification number (`1000`) and username (`kali`). Linux identifies you by this number behind the scenes, not by your username. *(Note: `0` is always the `root` superuser).*
 * **`gid=1000(kali)` (Primary Group ID):** The main group assigned to your user. Whenever you create a new file, it automatically belongs to this group. *(Note: Standard regular users usually start at ID 1000, while numbers 1–999 are reserved for system and background service accounts).*
 * **`groups=1000(kali),27(sudo)` (All Groups):** Every group your user belongs to, including secondary groups. For example, belonging to `27(sudo)` means you are allowed to run administrative commands using `sudo`. *(Note: If you are added to a new group, you must log out and log back in—or run newgrp—for it to appear here).*
+
+
+Used to check and validate the groups on the system:
+```bash
+getent <group>
+```
+
+Adds a user to a specific group:
+```bash
+sudo usermod -a -G group username 
+```
+
+Removes a user from a specific group:
+```bash
+sudo gpasswd --delete user group
+```
+
+
+
+
