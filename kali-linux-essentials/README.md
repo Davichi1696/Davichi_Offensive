@@ -392,5 +392,31 @@ Sorts a file, removes duplicate lines (`-u`), and counts how many unique lines r
 ```bash
 sort -u file.txt | wc -l
 ```
+Compares two wordlists (dictionaries) and counts how many identical lines they have in common:
+```bash
+comm -12 <(sort kaonashiWPA100M.txt) <(sort /usr/share/john/password.lst) | wc -l
+```
+
+Finds unique lines in `archivopequeno.txt` that do not exist in `kaonashiWPA100M.txt` and appends them to the end of `kaonashiWPA100M.txt` without printing the output to the terminal:
+```bash
+comm -23 <(sort -u archivopequeno.txt) <(sort -u /home/kali/Wordlist/kaonashiWPA100M.txt) | sudo tee -a /home/kali/Wordlist/kaonashiWPA100M.txt > /dev/null
+```
+
+#### Quick Reference Table for `comm`
+
+| Flag | Meaning |
+| :--- | :--- |
+| **`-12`** | Lines common to both files |
+| **`-23`** | Lines unique to the first file |
+| **`-13`** | Lines unique to the second file |
+
+---
+
+Connects remotely to another machine over SSH using a specific username and IP address:
+```bash
+ssh user@ip
+```
+
+
 
 ## **4. Apps installations**
