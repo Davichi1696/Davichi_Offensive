@@ -50,7 +50,7 @@ Davichi_Offensive/
 ├── assets/
 │   └── images/                        # Screenshots, network diagrams & PoC visuals
 ├── methodology-notes/
-│   ├── 01-reconnaissance/
+│   ├── 01-footprinting/
 │   ├── 02-scanning-enumeration/
 │   ├── 03-vulnerability-analysis/
 │   ├── 04-exploitation-notes/
