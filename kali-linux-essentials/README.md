@@ -1,18 +1,20 @@
-🐉 **Kali Linux Essentials & Basic Commands**
+# 🐉 **Kali Linux Essentials & Basic Commands**
 
-Prerequisites: Basic familiarity with how an operating system works (Worst case, there is a brief explanation of Linux architecture.)
+**Prerequisites:** Basic familiarity with how an operating system works (Worst case, there is a brief explanation of Linux architecture.)
 Goal: Build confidence in the Linux terminal by learning essential navigation, file management, permission, and networking commands—explained from a first-timer's perspective.
 
-📑 **Table of Contents**
 
-• 1. File System Architecture
-• 2. User Management & File Permissions
-• 2. Terminal Navigation, File Manipulation
-• 3. Networking & Connectivity Basics
-• 4. Process, Service & Package Management
-• 6. Visual Walkthrough & Additional Resources
 
-**1. Terminal Navigation & File System Architecture**
+## 📑 Table of Contents
+* [1. Terminal Navigation & File System Architecture](#1-terminal-navigation--file-system-architecture)
+* [2. User Management & File Permissions](#2-user-management--file-permissions)
+* [3. Terminal Navigation & File Manipulation](#3-terminal-navigation--file-manipulation)
+* [4. Networking & Connectivity Basics](#4-networking--connectivity-basics)
+* [5. Process, Service & Package Management](#5-process-service--package-management)
+* [6. Visual Walkthrough & Additional Resources](#6-visual-walkthrough--additional-resources)
+
+
+## **1. Terminal Navigation & File System Architecture**
 
 First-timer tip: Unlike Windows (C:\), Linux starts everything at the root directory (/). Your personal workspace is always /home/kali (represented by ~).
 
@@ -56,9 +58,9 @@ The main directory root (/) of the filesystem is at the top of the tree, and the
  
 
 
-**2. User Management & File Permissions**
+## **2. User Management & File Permissions**
 
-## 👤 User & Permission Management
+### 👤 User & Permission Management
 
 Shows which user you are currently logged in as:
 ```bash
