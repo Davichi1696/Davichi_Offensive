@@ -123,21 +123,40 @@ sudo gpasswd --delete <user> <group>
 ### To change file permissions you could use
 **chmod**
 <br>
-In the next texts is going to be explained
+In the following section is going to be explained
 
 Displays the built-in help menu and usage reference for the chmod command directly in the terminal
 ```bash
 chmod --help
 ```
-ugoa = u(ser) g(roup) o(others) a(ll)
+**ugoa = u(ser) g(roup) o(others) a(ll)**
+
+• u = User (The Owner): This is you (or whichever single account owns the file). Changing u only affects the person who owns the file.
+<br>
+• g = Group: A specific team or group of users assigned to the file (for example, sudo or developers). Changing g affects everyone who belongs to that group.
+<br>
+• o = Others: Everyone else on the computer who is not the owner and not in the file's group.
+<br>
+• a = All: A shortcut for everyone (u + g + o combined). Use this when you want to apply the exact same permission rule to all three categories at once.
+<br>
+
 
 Changes permissions so all users can read, write, and execute the file (note: the creator/owner is included in "all"):
 ```bash
 chmod a+rwx <file_to_change_permissions>
 ```
-Or could be with numbers instead:
+Or with numbers instead:
 ```bash
 chmod 777 <file_to_change_permissions>
+```
+
+Changes permissions so only the user (owner) can read, write, and execute the file (note: permissions for the group and others remain unchanged):
+```bash
+chmod u+rwx <file_to_change_permissions>
+```
+Or with numbers instead:
+```bash
+chmod 700 <file_to_change_permissions>
 ```
 
 Removes read and write permissions from the user (owner), and removes only read permissions from others:
