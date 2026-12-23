@@ -1,12 +1,10 @@
-🔍 Phase 01: Footprinting
+# 🔍 Phase 01: Footprinting
 
 [⬅️ Back to Main Portfolio](../README.md)
 
-# OSINT & Footprinting (Reconnaissance)
+> **Prerequisites:** Basic familiarity with the Linux command line, DNS concepts, and how web applications and IP addressing work.
 
 > **⚠️ Disclaimer:** All tools, commands, and techniques documented in this repository are strictly for **educational purposes** and authorized security assessments. Unauthorized scanning or information gathering against targets without explicit written permission is illegal.
-
-**Prerequisites:** Basic familiarity with the Linux command line, DNS concepts, and how web applications and IP addressing work.
 
 ### What is Footprinting?
 **Footprinting (Reconnaissance)** is the first phase of an ethical hack. Think of it like researching a building's blueprints and public directory before walking up to the front door:
