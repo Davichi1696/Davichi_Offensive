@@ -166,3 +166,227 @@ chmod u-rw,o-r <file_to_change_permissions>
 
 ## 3. Terminal Navigation, File Manipulation & Creation
 
+> **Important Note:** When navigating between directories using paths, you must wrap directory names that contain spaces in quotes (`" "` or `' '`).
+
+* **Color Coding in Terminal:** Blue = Directories | White = Regular Files
+
+---
+
+Moves up three directory levels in the filesystem hierarchy:
+```bash
+cd ../../..
+```
+
+Lists files and directories in long format, showing permissions, owner, group, size, and last modified date:
+```bash
+ls -l
+```
+
+Lists all files (including hidden files starting with `.`) in long format:
+```bash
+ls -a -l
+```
+
+Lists all files (including hidden ones) in long format and appends indicator symbols (`/` for directories, `*` for executables):
+```bash
+ls -Fla
+```
+
+Displays the last 1,000 commands used in the terminal (adding a number like `history 10` displays the last 10 commands):
+```bash
+history
+```
+
+Clears the terminal screen:
+```bash
+clear
+```
+
+Creates a new directory (wrap the name in quotes `' '` to create a folder with spaces in its name):
+```bash
+mkdir 'folder name'
+```
+
+Creates two separate directories (`ethernal` and `maquina`) at once:
+```bash
+mkdir ethernal maquina
+```
+
+Creates a parent directory (`nueva`) and two subdirectories (`nmap` and `exploit`) inside it simultaneously *(note: remove the space after `nombrecarpeta` if you want a single folder name)*:
+```bash
+mkdir -p nueva/{nmap,exploit}
+```
+
+Deletes an empty directory (quotes are not needed if the directory name is a single word):
+```bash
+rmdir 'Empty Directory'
+```
+
+Recursively deletes a directory along with all files and subdirectories inside it:
+```bash
+rm -r 'Full Directory'
+```
+
+Renames a directory (works for both empty and populated directories):
+```bash
+mv old_folder new_name
+```
+
+Renames a directory and prompts for confirmation (`-i` interactive mode) before overwriting if a folder with the target name already exists:
+```bash
+mv -i old_folder new_name
+```
+
+Displays the full path of your current working directory:
+```bash
+pwd
+```
+
+Opens the manual page for any command or application, showing its description, syntax, and available flags:
+```bash
+man any_application
+```
+
+Locates the binary, source, and manual page files for a specific command or tool (e.g., `aircrack-ng`):
+```bash
+whereis aircrack-ng
+```
+
+Searches for a specific file starting from the root directory `/` across all subdirectories *(note: searching from `/` produces a lot of output; narrow it down like `find /etc` if you know the approximate directory, or use `.*` to match any file extension)*:
+```bash
+find / -type f -name linuxbasicsforhackers.pdf
+```
+
+Searches for files or directories matching "flag" (`bandera`) and filters the output using `grep` *(note: standard `find` syntax uses `-name "*bandera*"`)*:
+```bash
+find / -name "*bandera*" 2>/dev/null | grep bandera
+```
+
+Searches for files matching `bandera*.txt` (or exact filename `ftpusers`) while hiding permission errors:
+```bash
+find / -name "bandera*.txt" 2>/dev/null
+find / -name "ftpusers" 2>/dev/null
+```
+* **`*` (Wildcard):** Matches any character(s) or number(s).
+* **`2>/dev/null`:** Redirects standard error messages (file descriptor `2`) to `/dev/null` so "Permission denied" errors are hidden from the output.
+
+Finds all directories where your current user has write permissions while suppressing error messages:
+```bash
+find / -writable -type d 2>/dev/null
+```
+
+Displays all currently running processes across the entire system (for all users, unlike the basic `ps` command):
+```bash
+ps aux
+```
+
+Filters running system processes to find a specific process by name using `grep`:
+```bash
+ps aux | grep process_name
+```
+
+Copies a file to a target directory with a new filename:
+```bash
+cp oldfile /root/newdirectory/newfile
+```
+
+Recursively copies a file or directory (`-r`) to a new location or filename:
+```bash
+cp -r source_item copied_item_name
+```
+
+Renames a file or moves it to another directory:
+```bash
+mv current_name new_name
+```
+
+Moves a file from its current path directly into your active working directory (represented by the dot `.`):
+```bash
+mv /path/to/file .
+```
+
+Moves a file cleanly from its original location to a specific destination path (best practice for moving files):
+```bash
+mv /path/to/file /new_path/
+```
+
+Reads and prints the entire contents of a file in the terminal (can be combined with `| grep` to filter specific text):
+```bash
+cat file.txt
+```
+
+Displays the first 10 lines of a file (you can change `-10` to any number, and combine with `| grep` to filter):
+```bash
+head -10 file.txt
+```
+
+Displays the last 20 lines of a file (note: no space between `-` and `20`; can also be combined with `| grep`):
+```bash
+tail -20 file.txt
+```
+
+Replaces all occurrences of `mysql` with `MYSQL` inside `~/Prueba` and saves the output to `Prueba2` (`s` = substitute/search, `g` = global replacement across every match on each line):
+```bash
+sed 's/mysql/MYSQL/g' ~/Prueba > Prueba2
+```
+
+Opens a file in the Nano terminal text editor so you can read and modify its contents:
+```bash
+nano file.txt
+```
+
+Creates a new empty file with any extension you specify:
+```bash
+touch file.txt
+```
+
+Creates a hidden file (any file starting with a dot `.` is hidden by default in Linux):
+```bash
+touch .hidden.extension
+```
+
+Writes text into a file (overwriting existing content with `>`, or appending to the bottom without overwriting using `>>`):
+```bash
+echo "Text to write" > filename.txt
+echo "Additional line" >> filename.txt
+```
+
+Converts an `.xml` file (such as an Nmap scan report) into an `.html` file:
+```bash
+xsltproc Ethernal.xml -o Ethernal.html
+```
+
+Displays the hardware architecture of the machine (e.g., `x86_64`, `aarch64`):
+```bash
+uname -m
+```
+
+Displays detailed information about the operating system version and distribution:
+```bash
+lsb_release -a
+```
+
+Creates a `root.zip` archive and recursively compresses all files and subdirectories inside `/root`:
+```bash
+zip -r root.zip /root
+```
+
+Decompresses a `.gz` (Gzip) compressed file:
+```bash
+gunzip file.gz
+```
+
+Identifies the true file type by inspecting its file headers (regardless of its file extension):
+```bash
+file filename
+```
+
+Counts the total number of lines in a file:
+```bash
+wc -l file.txt
+```
+
+Sorts a file, removes duplicate lines (`-u`), and counts how many unique lines remain:
+```bash
+sort -u file.txt | wc -l
+```
