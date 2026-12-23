@@ -63,15 +63,17 @@ The main directory root (/) of the filesystem is at the top of the tree, and the
 Shows which user you are currently logged in as:
 ```bash
 whoami
+```
 
 Switches to the superuser (root)—requires your current user to belong to the sudo group:
 ```bash
 sudo su
+```
 
 Switches to whichever specific user account you want:
 ```bash
 su <username>
-
+```
 
 
 
