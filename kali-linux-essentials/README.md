@@ -1,7 +1,5 @@
 # 🐉 **Kali Linux Essentials & Basic Commands**
 
-# 🐉 Kali Linux Essentials & Basic Commands
-
 [⬅️ Back to Main Portfolio](../README.md)
 
 > **Prerequisites:** Basic familiarity with how an operating system works *(or start with the Linux Architecture guide below if you are brand new)*.  
