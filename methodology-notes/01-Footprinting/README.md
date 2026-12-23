@@ -1,6 +1,6 @@
 🔍 Phase 01: Footprinting
 
-[← Back to Main Portfolio](../README.md)
+[⬅️ Back to Main Portfolio](../README.md)
 
 # OSINT & Footprinting (Reconnaissance)
 
