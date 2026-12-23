@@ -2,7 +2,8 @@
 
 [⬅️ Back to Main Portfolio](../README.md)
 
-> **Prerequisites:** Basic familiarity with how an operating system works *(or start with the Linux Architecture guide below if you are brand new)*.  
+> **Prerequisites:** Basic familiarity with how an operating system works *(or start with the Linux Architecture guide below if you are brand new)*.
+
 > **Goal:** Build confidence in the Linux terminal by learning essential navigation, file management, permission, and networking commands—explained from a first-timer's perspective.
 
 > [!WARNING]
