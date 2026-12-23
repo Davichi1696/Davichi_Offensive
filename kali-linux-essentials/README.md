@@ -73,10 +73,28 @@ Switches to whichever specific user account you want:
 ```bash
 su <username>
 ```
+Allows changing the password of the current user:
+```bash
+passwd 
+```
 
+Allows changing the password of a specific user I choose:
+```bash
+sudo passwd <username> (kali, root)
+```
 
+ Creates a new user. You can access this account directly from root or by switching users:
+```bash
+sudo adduser <username>
+```
 
+Deletes the specified user along with their home directory:
+```bash
+sudo deluser <username_to_delete> --remove-home
+```
 
-
-
+Shows which groups my user belongs to:
+```bash
+id
+```
 
