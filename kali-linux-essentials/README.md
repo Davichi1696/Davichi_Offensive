@@ -420,3 +420,83 @@ ssh user@ip
 
 
 ## **4. Apps installations**
+
+### Application Installation Commands
+
+#### 1. APT Option
+Updates the local package list so your system knows about the latest available software versions:
+```bash
+sudo apt update
+```
+
+Upgrades all currently installed packages on your system to their newest versions:
+```bash
+sudo apt upgrade
+```
+
+Installs a specific application from the official repositories:
+```bash
+sudo apt install app_name
+```
+
+#### 2. GitHub Option
+> **Best Practice:** If you are downloading a tool from GitHub, create a dedicated directory for it inside your `Tools` folder first.
+
+Find the repository on GitHub, copy its clone URL from the documentation, and download it locally:
+```bash
+git clone https://github.com
+```
+
+Install the required Python 3 dependencies listed in the repository (or follow the specific installation steps in the project's README):
+```bash
+pip3 install -r requirements.txt
+```
+
+#### 3. `.deb` Package Option
+Installs a local Debian (`.deb`) package file directly:
+```bash
+sudo dpkg -i filename.deb
+```
+
+#### Installing `pip2` for Legacy Python 2 Tools
+*(Use this if a legacy tool requires Python 2 and `pip` fails to install modules)*
+
+Downloads the Python 2.7 `get-pip.py` installation script:
+```bash
+curl https://pypa.io --output get-pip.py
+```
+
+Runs the script with Python 2 to install `pip2`:
+```bash
+sudo python2 get-pip.py
+```
+
+---
+
+### File Download Commands (Linux)
+
+Downloads a file from a remote URL and saves it with its original filename (`-O`):
+```bash
+curl -O http://192.168.173
+```
+
+Downloads a file directly from a remote URL into your current directory:
+```bash
+wget http://192.168.173
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
