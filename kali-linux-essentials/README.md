@@ -127,7 +127,7 @@ In the next texts is going to be explained
 Displays the built-in help menu and usage reference for the chmod command directly in the terminal
 ```bash
 chmod --help
-```bash
+```
 ugoa = u(ser) g(roup) o(others) a(ll)
 
 Changes permissions so all users can read, write, and execute the file (note: the creator/owner is included in "all"):
