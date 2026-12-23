@@ -121,7 +121,8 @@ Removes a user from a specific group:
 sudo gpasswd --delete <user> <group>
 ```
 ### To change file permissions you could use
-chmod
+**chmod**
+<br>
 In the next texts is going to be explained
 
 Displays the built-in help menu and usage reference for the chmod command directly in the terminal
