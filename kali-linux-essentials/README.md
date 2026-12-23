@@ -503,8 +503,10 @@ ifconfig
 
 Manually assigns a static IP address, netmask, and broadcast address to a network interface (shown here for `eth0`, and works the same way for `wlan0`):
 ```bash
-ifconfig eth0 192.168.181.115 netmask 255.255.0.0 broadcast 192.168.1.255
+ifconfig eth0 192.168.181.115 netmask 255.255.255.0 broadcast 192.168.181.255
 ```
+> **Note:** The IP address `192.168.181.115` is just a randomly selected example—replace it with an available IP address from your target network's subnet (and remember that changes made with `ifconfig` are temporary and reset after a reboot).
+
 
 #### Changing the MAC Address (Spoofing)
 Brings the network interface down, assigns a new custom MAC address, and brings the interface back up:
