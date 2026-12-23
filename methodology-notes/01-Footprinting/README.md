@@ -1,9 +1,9 @@
-🔍 Phase 01: Reconnaissance
+🔍 Phase 01: Footprinting
 
 ⬅️ Back to Main Portfolio
 Prerequisites: Basic understanding of TCP/IP, DNS, and how web browsers/servers communicate.
 Goal: Learn how to gather publicly available information (OSINT) and map out a target's external footprint from a first-timer's perspective.
-
+methodology-notes/01-Footprinting/README.md
 📑 Table of Contents
 
 • 1. What is Reconnaissance? (First-Timer Overview)
