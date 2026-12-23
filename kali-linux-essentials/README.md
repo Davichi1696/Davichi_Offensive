@@ -16,7 +16,7 @@ Goal: Build confidence in the Linux terminal by learning essential navigation, f
 
 First-timer tip: Unlike Windows (C:\), Linux starts everything at the root directory (/). Your personal workspace is always /home/kali (represented by ~).
 
-################################### Architecture ####################################
+## ################################### Architecture ####################################
 
 The main directory root (/) of the filesystem is at the top of the tree, and the following are the most important subdirectories to know:
 
@@ -60,7 +60,6 @@ The main directory root (/) of the filesystem is at the top of the tree, and the
 
 ## 👤 User & Permission Management
 
-### Check Current User & Switch Accounts
 Shows which user you are currently logged in as:
 ```bash
 whoami
