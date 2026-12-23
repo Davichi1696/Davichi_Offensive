@@ -21,7 +21,7 @@
 
 ## **1. Terminal Navigation & File System Architecture**
 
-First-timer tip: Unlike Windows (C:\), Linux starts everything at the root directory (/). Your personal workspace is always /home/kali (represented by ~).
+**First-timer tip:** Unlike Windows (C:\), Linux starts everything at the root directory (/). Your personal workspace is always /home/kali (represented by ~).
 
 ### 🛠️ Architecture
 
