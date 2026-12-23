@@ -14,7 +14,7 @@
 ## 📑 Table of Contents
 * [1. Terminal Navigation & File System Architecture](#1-terminal-navigation--file-system-architecture)
 * [2. User Management & File Permissions](#2-user-management--file-permissions)
-* [3. Terminal Navigation, File Manipulation & Creation](#3-terminal-navigation--file-manipulation)
+* [3. Terminal Navigation, File Manipulation & Creation](#3-terminal-navigation-file-manipulation--creation)
 * [4. Networking & Connectivity Basics](#4-networking--connectivity-basics)
 * [5. Process, Service & Package Management](#5-process-service--package-management)
 * [6. Visual Walkthrough & Additional Resources](#6-visual-walkthrough--additional-resources)
