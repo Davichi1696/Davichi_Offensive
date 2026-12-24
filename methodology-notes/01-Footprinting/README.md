@@ -195,7 +195,7 @@ run
 ### Knockpy (Subdomain Scanner)
 *Prerequisites: `python3`, `pip3`, `git`*
 
-* **Official Repository:** [guelfoweb/knockpy](https://github.com) *(GPL-3.0 License)*
+* **Official Repository:** [guelfoweb/knockpy](https://github.com/guelfoweb/knockpy) *(GPL-3.0 License)*
 
 Clones the repository, installs dependencies, and runs a subdomain scan (using passive recon and/or bruteforce):
 ```bash
