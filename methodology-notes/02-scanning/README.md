@@ -12,6 +12,7 @@
 ### Quick Navigation
 * [Local Host Discovery (`arp-scan` & `netdiscover`)](#local-host-discovery-arp-scan--netdiscover)
 * [Network Routing & Active Ports (`netstat` & `kill`)](#network-routing--active-ports-netstat--kill)
+* [Social Engineering & Phishing Simulation (`HiddenEye`)](#social-engineering--phishing-simulation-hiddeneye)
 * [Beginner Practice Checklist](#beginner-practice-checklist)
 
 ---
@@ -71,6 +72,18 @@ Terminates a running process by its Process ID (`PID`)—useful when a local web
 sudo kill <PID>
 ```
 *(Tip: Use `sudo kill -9 <PID>` only if a process refuses to close normally, as `-9` forces an immediate shutdown).*
+
+---
+
+## Social Engineering & Phishing Simulation (`HiddenEye`)
+
+> **💡 Beginner Concept:** Technical security controls can be bypassed if a user is tricked into handing over their credentials. In authorized engagements, security teams run **phishing simulations** to measure employee awareness and test defensive email/web filtering.
+
+* **What is HiddenEye?** **HiddenEye** is a Python-based open-source social engineering toolkit used in controlled environments and security awareness training to simulate login pages, host local test servers, and study how credential-harvesting attacks work.
+* **Reference Guide:** [HiddenEye - Modern Phishing Tool With Advanced Functionality (GeeksforGeeks)](https://www.geeksforgeeks.org/hiddeneye-modern-phishing-tool-with-advanced-functionality/)
+* **Defensive Takeaway:** Always verify the exact domain name in the browser address bar, check TLS certificate details, and use phishing-resistant Multi-Factor Authentication (MFA/FIDO2) so captured passwords alone cannot compromise an account.
+
+*(Tip: Before spinning up any local simulation server in a lab, use `sudo netstat -tulnp` to ensure port `80` or `8080` isn't already occupied by another service).*
 
 ---
 
