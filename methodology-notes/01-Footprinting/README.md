@@ -194,12 +194,18 @@ run
 
 ### Knockpy (Subdomain Scanner)
 *Prerequisites: `python3`, `pip3`, `git`*
+
+* **Official Repository:** [guelfoweb/knockpy](https://github.com) *(GPL-3.0 License)*
+
+Clones the repository, installs dependencies, and runs a subdomain scan (using passive recon and/or bruteforce):
 ```bash
 git clone https://github.com
-cd knock
+cd knockpy
 pip3 install -r requirements.txt
-python3 knockpy.py example.com
+knockpy -d example.com --recon --bruteforce
 ```
+*(Note: Depending on your installation method, you can also run it via `python3 knockpy.py -d example.com --recon` or install it inside a virtual environment using `pip install .`)*
+
 
 ### Fierce (DNS Reconnaissance)
 Performs DNS scanning and locates non-contiguous IP space and hostnames:
