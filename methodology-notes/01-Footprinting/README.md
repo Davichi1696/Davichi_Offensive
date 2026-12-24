@@ -231,7 +231,7 @@ sherlock --print-all "target_username"
 * **[Pentest-Tools](https://pentest-tools.com):** Commercial web-based platform for subdomain enumeration, port scanning, and attack surface mapping.
 * **[Wayback Machine (Archive.org)](https://archive.org):** Views historical snapshots of websites to uncover old endpoints, removed pages, or legacy technologies.
 * **[BreachDirectory](https://breachdirectory.org):** Checks if email addresses or usernames have appeared in known password leaks.
-* * **[Have I Been Pwned](https://haveibeenpwned.com):** Checks if an email address or domain has been compromised in public data breaches.
+* **[Have I Been Pwned](https://haveibeenpwned.com):** Checks if an email address or domain has been compromised in public data breaches.
 * **[DeHashed](https://dehashed.com):** Search engine for leaked credentials and breach records.
 * **[Have I Been Sold](https://haveibeensold.app):** Checks whether an email address has been exposed or traded on data-broker lists.
 
