@@ -2,9 +2,9 @@
 
 [⬅️ Back to Main Portfolio](../../README.md)
 
-> **⚠️ Disclaimer:** All tools, commands, and techniques documented in this repository are strictly for **educational purposes** and authorized security assessments. Scanning networks or hosts without explicit written permission is illegal.
+> **Prerequisites:** Basic familiarity with the Linux terminal, IPv4 subnetting (CIDR notation like `/24`), MAC addresses, and TCP/UDP ports.
 
-**Prerequisites:** Basic familiarity with the Linux terminal, IPv4 subnetting (CIDR notation like `/24`), MAC addresses, and TCP/UDP ports.
+> **⚠️ Disclaimer:** All tools, commands, and techniques documented in this repository are strictly for **educational purposes** and authorized security assessments. Scanning networks or hosts without explicit written permission is illegal.
 
 ### What is Scanning?
 **Scanning** is the second phase of an ethical hack. After gathering passive information during Footprinting, you actively probe the target network to discover live hosts, open ports, active network routes, and running services.
