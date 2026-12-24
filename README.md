@@ -30,7 +30,7 @@ Click on any phase below to explore beginner-friendly guides, command references
 | Phase | Directory | Focus Areas |
 | :--- | :--- | :--- |
 | **01** | [Footprinting](./methodology-notes/01-Footprinting/README.md) | OSINT, Passive/Active Discovery, Subdomain & DNS Enumeration |
-| **02** | [Scanning & Enumeration](./methodology-notes/02-scanning-enumeration/README.md) | Port Scanning, Service Fingerprinting, SMB, SNMP, Web Enumeration |
+| **02** | [Scanning](./methodology-notes/02-scanning/README.md) | Port Scanning, Service Fingerprinting, SMB, SNMP, Web Enumeration |
 | **03** | [Vulnerability Analysis](./methodology-notes/03-vulnerability-analysis/README.md) | CVE Research, CMS Auditing, Misconfiguration Analysis |
 | **04** | [Exploitation Notes](./methodology-notes/04-exploitation-notes/README.md) | Web Attacks (SQLi, XSS), Exploit Adaptation, Payload Delivery |
 | **05** | [Privilege Escalation](./methodology-notes/05-privilege-escalation/README.md) | Linux/Windows Local Enumeration, SUID, Cron, Kernel & Service Flaws |
