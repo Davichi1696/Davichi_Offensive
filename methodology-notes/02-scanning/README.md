@@ -1,6 +1,6 @@
-[⬅️ Back to Main Portfolio](../../README.md)
+# 🛰️ Scanning & Network Discovery
 
-# Scanning & Network Discovery
+[⬅️ Back to Main Portfolio](../../README.md)
 
 > **⚠️ Disclaimer:** All tools, commands, and techniques documented in this repository are strictly for **educational purposes** and authorized security assessments. Scanning networks or hosts without explicit written permission is illegal.
 
