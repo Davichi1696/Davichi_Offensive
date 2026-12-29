@@ -15,6 +15,7 @@
 * [Firewall Evasion & Advanced TCP Scans](#firewall-evasion--advanced-tcp-scans)
 * [Nmap Scripting Engine (NSE) & Automation (`SuperEnum`)](#nmap-scripting-engine-nse--automation-superenum)
 * [Service-Specific Enumeration (SMB, NFS, SSH, FTP, TELNET, LDAP, KERBEROS & HTTP(Web))](#service-specific-enumeration-smb-nfs-ssh-ftp-telnet-ldap-kerberos--http-web-)
+* [Service-Specific Enumeration (SMB, NFS, SSH, FTP, Telnet, LDAP, Kerberos & HTTP(Web))](#service-specific-enumeration-smb-nfs-ssh-ftp-telnet-ldap-kerberos--httpweb)
 * [Beginner Practice Checklist](#beginner-practice-checklist)
 
 ---
