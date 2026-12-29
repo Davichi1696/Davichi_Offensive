@@ -15,7 +15,6 @@
 * [Firewall Evasion & Advanced TCP Scans](#firewall-evasion--advanced-tcp-scans)
 * [Nmap Scripting Engine (NSE) & Automation (`SuperEnum`)](#nmap-scripting-engine-nse--automation-superenum)
 * [Service-Specific Enumeration (SMB, NFS, SSH, FTP & Web)](#service-specific-enumeration-smb-nfs-ssh-ftp--web)
-* [Identifying a Domain Controller (Active Directory)](#identifying-a-domain-controller-active-directory)
 * [Beginner Practice Checklist](#beginner-practice-checklist)
 
 ---
@@ -197,9 +196,4 @@ nikto -h http://example.com
 ```
 
 ---
-
-## Identifying a Domain Controller (Active Directory)
-
-> **💡 Beginner Concept:** A **Domain Controller (DC)** is the central Windows server managing authentication, users, and policies in an Active Directory (AD) network. Spotting a DC early during enumeration tells you that Kerberos and LDAP are in play.
-
 
