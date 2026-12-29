@@ -78,6 +78,8 @@ sudo nmap -A -sC -sV 198.51.100.0
 
 > **💡 Note:** Remember **this is just an random IP (198.51.100.0)** and you can change a IP for a complete pool of IPs or vice versa.
 
+> **💡 Note:** Remember there are some parameters that required **SUDO** permissions such as **-O || -A**.
+
 ---
 
 ## Fast Port Discovery & Service Auditing Workflows
