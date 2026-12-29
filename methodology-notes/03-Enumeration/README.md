@@ -2,7 +2,7 @@
 
 [⬅️ Back to Main Portfolio](../../README.md)
 
-> **Prerequisites:** Basic familiarity with the Linux terminal, TCP/UDP ports, the TCP 3-way handshake, and common network services recognition (SSH, TELNET SMB, HTTP, LDAP, Kerberos).
+> **Prerequisites:** Basic familiarity with the Linux terminal, TCP/UDP ports, the TCP 3-way handshake, and common network services recognition (SMB, NFS, SSH, FTP, TELNET, LDAP, Kerberos & HTTP(WEB)).
 
 > **⚠️ Disclaimer:** All tools, commands, and techniques documented in this repository are strictly for **educational purposes** and authorized security assessments. Scanning or enumerating systems without explicit written permission is illegal.
 
@@ -14,7 +14,7 @@
 * [Fast Port Discovery & Service Auditing Workflows](#fast-port-discovery--service-auditing-workflows)
 * [Firewall Evasion & Advanced TCP Scans](#firewall-evasion--advanced-tcp-scans)
 * [Nmap Scripting Engine (NSE) & Automation (`SuperEnum`)](#nmap-scripting-engine-nse--automation-superenum)
-* [Service-Specific Enumeration (SMB, NFS, SSH, FTP & Web)](#service-specific-enumeration-smb-nfs-ssh-ftp--web)
+* [Service-Specific Enumeration (SMB, NFS, SSH, FTP, TELNET, LDAP, KERBEROS & HTTP(Web))](#service-specific-enumeration-smb-nfs-ssh-ftp-telnet-ldap-kerberos--http-web-)
 * [Beginner Practice Checklist](#beginner-practice-checklist)
 
 ---
@@ -157,7 +157,7 @@ sudo ./superenum
 
 ---
 
-## Service-Specific Enumeration (SMB, NFS, SSH, FTP & Web)
+## Service-Specific Enumeration (SMB, NFS, SSH, FTP, Telnet, LDAP, Kerberos & HTTP(Web))
 
 ### SMB & NetBIOS Enumeration (Ports `137–139`, `445`)
 Discovers shared folders, OS details, `NetBIOS_Domain_Name`, and `DNS_Tree_Name`:
