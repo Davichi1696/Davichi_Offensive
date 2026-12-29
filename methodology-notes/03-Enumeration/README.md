@@ -39,6 +39,9 @@
 | **`-v` / `-vvv`** | Output | **Verbosity:** Prints real-time progress and extra details as Nmap runs |
 | **`-T4`** | Timing | Sets timing template to **Aggressive** (`T0` paranoid $\rightarrow$ `T5` insane; `T4` is standard for labs) |
 
+> **💡 Tip:** You can change -sC and -sV for -sVC, or you can start with -sV just to take note first of the version of the ports you already find open.
+
+
 ### Essential Starter Commands
 
 Resolves a domain's IP address and checks if it responds to host discovery without scanning ports:
@@ -60,7 +63,7 @@ Runs a thorough enumeration scan (OS, versions, default scripts, traceroute):
 ```bash
 sudo nmap -A -sC -sV 192.0.2.10
 ```
-
+> **💡 Tip:** It is recommended to start the enumeration with **-p-** and **-O** parameters or that is how I started, allows me to take a look over the all ports and the OS, after this you can keep diging into the enviroment you are working on.
 ---
 
 ## Fast Port Discovery & Service Auditing Workflows
@@ -68,7 +71,7 @@ sudo nmap -A -sC -sV 192.0.2.10
 > **💡 Pro Tip (Two-Step Workflow):** Running `-sV -sC` across all 65,535 ports at once takes a long time. Instead, run a **fast sweep** to find open ports first, then run a **deep version/script scan** only on the ports that are actually open.
 
 ### Step 1: Fast Full-Port Sweep
-Scans all 65,535 TCP ports quickly and saves the output in XML format (`-oX`):
+Scans all 65,535 TCP ports quickly and saves the output in XML format (`-oX`), saving the file is optional:
 ```bash
 sudo nmap -sS -p- -vvv --min-rate 6000 192.0.2.10 -oX open_ports.xml
 ```
