@@ -54,16 +54,30 @@ Performs a ping sweep across an entire `/24` subnet to list all active hosts:
 nmap -sn 198.51.100.0/24
 ```
 
+Scans **all 65,535 TCP ports** instead of only the default top 1,000
+```bash
+nmap -p- 198.51.100.0/24
+```
+
+Attempts to fingerprint the target's operating system
+```bash
+nmap -O 198.51.100.0/24
+```
+
 Scans a target even if ICMP ping is blocked by a firewall:
 ```bash
-nmap -Pn 192.0.2.10
+nmap -Pn 198.51.100.0
 ```
 
 Runs a thorough enumeration scan (OS, versions, default scripts, traceroute):
 ```bash
-sudo nmap -A -sC -sV 192.0.2.10
+sudo nmap -A -sC -sV 198.51.100.0
 ```
+
 > **💡 Tip:** It is recommended to start the enumeration with **-p-** and **-O** parameters or that is how I started, allows me to take a look over the all ports and the OS, after this you can keep diging into the enviroment you are working on.
+
+> **💡 Note:** Remember **this is just an random IP (198.51.100.0)** and you can change a IP for a complete pool of IPs or vice versa.
+
 ---
 
 ## Fast Port Discovery & Service Auditing Workflows
