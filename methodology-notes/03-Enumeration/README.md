@@ -38,7 +38,7 @@
 | **`-v` / `-vvv`** | Output | **Verbosity:** Prints real-time progress and extra details as Nmap runs |
 | **`-T4`** | Timing | Sets timing template to **Aggressive** (`T0` paranoid $\rightarrow$ `T5` insane; `T4` is standard for labs) |
 
-> **💡 Tip:** You can change -sC and -sV for -sVC, or you can start with -sV just to take note first of the version of the ports you already find open.
+> **💡 Tip:** You can change -sC and -sV for -sVC, or you can start with -sV just to take notes first of the version of the ports you already find open.
 
 
 ### Essential Starter Commands
