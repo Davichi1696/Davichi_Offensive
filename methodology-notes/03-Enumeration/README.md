@@ -2,7 +2,7 @@
 
 [⬅️ Back to Main Portfolio](../../README.md)
 
-> **Prerequisites:** Basic familiarity with the Linux terminal, TCP/UDP ports, the TCP 3-way handshake, and common network services (SSH, SMB, HTTP, LDAP, Kerberos).
+> **Prerequisites:** Basic familiarity with the Linux terminal, TCP/UDP ports, the TCP 3-way handshake, and common network services recognition (SSH, TELNET SMB, HTTP, LDAP, Kerberos).
 
 > **⚠️ Disclaimer:** All tools, commands, and techniques documented in this repository are strictly for **educational purposes** and authorized security assessments. Scanning or enumerating systems without explicit written permission is illegal.
 
