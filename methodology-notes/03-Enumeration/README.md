@@ -195,5 +195,27 @@ Scans a web server for outdated software, dangerous default files, and insecure 
 nikto -h http://example.com
 ```
 
----
+## Beginner Practice Checklist
+
+> **🎯 Goal:** Use this checklist on your next lab machine or CTF target to build a repeatable enumeration habit from scratch.
+
+### Phase 1: Host & Port Discovery
+- [ ] **Verify target reachability:** Run a ping sweep (`nmap -sn`) or skip ping (`-Pn`) if ICMP is blocked.
+- [ ] **Find all open TCP ports:** Run a fast full-port scan (`sudo nmap -sS -p- --min-rate 5000 <TARGET_IP>`) so you don't miss high-numbered ports.
+- [ ] **Check key UDP services:** Run a targeted UDP scan (`sudo nmap -sU --top-ports 20 <TARGET_IP>`) to catch DNS (`53`), SNMP (`161`), or NFS (`2049`).
+
+### Phase 2: Service & Version Fingerprinting
+- [ ] **Identify exact software versions:** Run `-sV -sC -O` *only* on the open ports you discovered in Phase 1.
+- [ ] **Save your scan outputs:** Export results (`-oN` or `-oX`) into a dedicated lab folder so you never have to re-scan the same host twice.
+- [ ] **Note the Operating System & Architecture:** Confirm whether you are dealing with Linux or Windows (and whether Active Directory ports like `88`, `389`, or `445` are open).
+
+### Phase 3: Deep Service-Specific Enumeration
+- [ ] **If HTTP/HTTPS (`80`, `443`, `8080`) is open:** Check web technologies, inspect page source/robots.txt, and run a web scanner (`nikto`) or directory brute-forcer.
+- [ ] **If SMB (`139`, `445`) is open:** Enumerate shares and OS/domain details using `smb-enum-shares` and `smb-os-discovery`.
+- [ ] **If NFS (`111`, `2049`) is open:** Check available exports with `showmount -e <TARGET_IP>` and inspect mount permissions.
+- [ ] **If FTP (`21`) or SSH (`22`) is open:** Test for anonymous FTP login (`ftp-anon`) and check SSH authentication methods.
+
+### Phase 4: Documentation & Next Steps
+- [ ] **Highlight unusual ports or outdated versions:** Write down 2–3 promising entry points to research in the **Vulnerability Analysis** phase.
+- [ ] **Capture clean screenshots:** Save terminal outputs of key findings for your lab notes or report.
 
